@@ -1,0 +1,26 @@
+# 환경 변수
+.env
+
+# Node modules
+node_modules/
+
+# 빌드 결과물
+build/
+dist/
+
+# 로그
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 임시 파일
+*.tmp
